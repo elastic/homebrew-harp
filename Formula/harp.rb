@@ -5,15 +5,15 @@
 class Harp < Formula
   desc "Secret management toolchain"
   homepage "https://github.com/elastic/harp"
-  version "0.2.12"
+  version "0.2.13"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/elastic/harp/releases/download/v0.2.12/harp-darwin-amd64-v1.tar.gz"
+      url "https://github.com/elastic/harp/releases/download/v0.2.13/harp-darwin-amd64-v1.tar.gz"
       sha256 "10f8265a060c550c699a40728060af7d8717ec32a9d063bf1f756ee60afdc119"
     elsif Hardware::CPU.arm?
-      url "https://github.com/elastic/harp/releases/download/v0.2.12/harp-darwin-arm64-v8.0.tar.gz"
+      url "https://github.com/elastic/harp/releases/download/v0.2.13/harp-darwin-arm64-v8.0.tar.gz"
       sha256 "840b57d74a57205631c68e5590e05cc2656a799173aaebcdefa9c5f618301c4f"
     end
   end
@@ -21,15 +21,15 @@ class Harp < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/elastic/harp/releases/download/v0.2.12/harp-linux-amd64-v1.tar.gz"
+        url "https://github.com/elastic/harp/releases/download/v0.2.13/harp-linux-amd64-v1.tar.gz"
         sha256 "27ce288943e1ade60689243ff7323d81a570b3daf41067d0f1daae5e33288640"
       end
     elsif Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/elastic/harp/releases/download/v0.2.12/harp-linux-arm64-v8.0.tar.gz"
+        url "https://github.com/elastic/harp/releases/download/v0.2.13/harp-linux-arm64-v8.0.tar.gz"
         sha256 "3a71502ff734f56103cbb260f14200d92aa0f3e43404969c019ad40278300f03"
       else
-        url "https://github.com/elastic/harp/releases/download/v0.2.12/harp-linux-arm-6.tar.gz"
+        url "https://github.com/elastic/harp/releases/download/v0.2.13/harp-linux-arm-6.tar.gz"
         sha256 "044f3217f8b9b8bccad646111bfc79ca440949a320b910ebb76827fb0d4984b0"
       end
     end
