@@ -5,32 +5,31 @@
 class Harp < Formula
   desc "Secret management toolchain"
   homepage "https://github.com/elastic/harp"
-  version "0.2.12"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/elastic/harp/releases/download/v0.2.12/harp-darwin-amd64-v1.tar.gz"
-      sha256 "10f8265a060c550c699a40728060af7d8717ec32a9d063bf1f756ee60afdc119"
+      url "https://github.com/elastic/harp/releases/download/v0.2.13/harp-darwin-amd64-v1.tar.gz"
+      sha256 "ab669f7ef9f8eb58cb186e79ae6fdd3b9b97a31e4dcb56b0ad48e39cdd013202"
     elsif Hardware::CPU.arm?
-      url "https://github.com/elastic/harp/releases/download/v0.2.12/harp-darwin-arm64-v8.0.tar.gz"
-      sha256 "840b57d74a57205631c68e5590e05cc2656a799173aaebcdefa9c5f618301c4f"
+      url "https://github.com/elastic/harp/releases/download/v0.2.13/harp-darwin-arm64-v8.0.tar.gz"
+      sha256 "4cebeee0851a0a46699b1acd5a4d8bd6c58a5a90c66cbe5c262f50d8b9ab463a"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/elastic/harp/releases/download/v0.2.12/harp-linux-amd64-v1.tar.gz"
-        sha256 "27ce288943e1ade60689243ff7323d81a570b3daf41067d0f1daae5e33288640"
+        url "https://github.com/elastic/harp/releases/download/v0.2.13/harp-linux-amd64-v1.tar.gz"
+        sha256 "c564b46893e483fa7a38113ad356ebc3f7fe4b6f606eb55fc478f2e253e87102"
       end
     elsif Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/elastic/harp/releases/download/v0.2.12/harp-linux-arm64-v8.0.tar.gz"
-        sha256 "3a71502ff734f56103cbb260f14200d92aa0f3e43404969c019ad40278300f03"
+        url "https://github.com/elastic/harp/releases/download/v0.2.13/harp-linux-arm64-v8.0.tar.gz"
+        sha256 "4a03103f260ad90df5402d76b609dd18c922e60983f8e58d714cf4bea39c4406"
       else
-        url "https://github.com/elastic/harp/releases/download/v0.2.12/harp-linux-arm-6.tar.gz"
-        sha256 "044f3217f8b9b8bccad646111bfc79ca440949a320b910ebb76827fb0d4984b0"
+        url "https://github.com/elastic/harp/releases/download/v0.2.13/harp-linux-arm-6.tar.gz"
+        sha256 "a3010bd363344aeff9ad83f9948df836d4c7cbf5240c9b0fa79a184b143c10d8"
       end
     end
   end
